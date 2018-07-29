@@ -1,4 +1,6 @@
-# LinkHelper: gameShow
+# LinkHelper
+
+## gameShow
 
 Use `LinkHelper.gameShow(game)` to generate a URL to a game detail page. Pass an instance of `App\Game` as shown.
 
@@ -8,7 +10,9 @@ The below example assuming you're looping through a collection of `App\Game` ins
 <a href="{{ LinkHelper.gameShow(item.game) }}">{{ item.game.title }}</a>
 ```
 
-# DateHelper: isNew
+# DateHelper
+
+## isNew
 
 Use `DateHelper.isNew(date)` to check if a date is within the last 7 days. Returns true/false.
 
@@ -16,7 +20,9 @@ Use `DateHelper.isNew(date)` to check if a date is within the last 7 days. Retur
 {{ if DateHelper.isNew(item.release_date) }}
 ```
 
-# SerialHelper: unserialize
+# SerialHelper
+
+## unserialize
 
 Currently this has a very specific use case. It is used in Admin screens for quickly converting a serialised array 
 into an array that Twig can loop through.
